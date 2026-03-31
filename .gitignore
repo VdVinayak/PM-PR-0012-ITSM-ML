@@ -1,0 +1,44 @@
+# Credentials & secrets
+config/.env
+*.env
+
+# Data files — never push raw data to GitHub
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Model artifacts (too large for GitHub)
+models/*.pkl
+models/*.joblib
+models/*.h5
+!models/.gitkeep
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+
+# Reports output
+reports/figures/*
